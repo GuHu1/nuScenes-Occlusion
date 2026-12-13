@@ -1,0 +1,61 @@
+# Python 缓存与构建产物
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Python 测试相关
+tests/
+test_*.py
+*_test.py
+smoke_*.py
+*_smoke.py
+conftest.py
+pytest.ini
+tox.ini
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.benchmarks/
+.ipynb_checkpoints/
+
+# 日志与训练中间输出
+logs/
+*.log
+*.log.*
+*.pid
+nohup.out
+events.out.tfevents.*
+*.tfevents.*
+
+# 可视化结果
+/outputs/visualizations/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# 系统与 IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 临时文件
+*.tmp
+*.temp
+.cache/

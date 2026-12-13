@@ -1,0 +1,16 @@
+model:
+  hidden: 128
+  heads: 4
+  layers: 3
+  encoder_layers: 2
+  history_frames: 5
+  horizon: 6
+  num_classes: 10
+  dropout: 0.1
+
+train:
+  epochs: 30
+  batch_size: 128
+  lr: 0.0003
+  weight_decay: 0.0001
+  num_workers: 4

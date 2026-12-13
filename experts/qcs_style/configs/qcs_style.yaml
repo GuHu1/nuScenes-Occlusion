@@ -1,0 +1,23 @@
+model:
+  hidden: 160
+  heads: 8
+  layers: 6
+  encoder_layers: 2
+  max_history: 5
+  max_future: 5
+  max_missing: 12
+  max_lanes: 24
+  points_per_lane: 20
+  max_neighbors: 8
+  max_neighbor_states: 10
+  num_classes: 10
+  dropout: 0.1
+
+train:
+  epochs: 60
+  batch_size: 32          # per GPU; 4 x 3090
+  lr: 0.0003
+  weight_decay: 0.0001
+  num_workers: 0
+  amp: true
+  map_loss_weight: 0.05

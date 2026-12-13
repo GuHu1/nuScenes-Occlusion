@@ -1,0 +1,34 @@
+project:
+  version: v1.0-trainval
+  splits: [train, val]
+  classes: [car, truck, bus, trailer, construction_vehicle, pedestrian, motorcycle, bicycle]
+  traffic_classes: [car, truck, bus, trailer, construction_vehicle]
+  history_frames: 5
+  future_frames: 5
+  terminal_frames: 6
+  max_qcs_missing: 12
+  max_ego_distance: 50.0
+
+routing:
+  short_duration: 3.0
+  straight_heading: 0.2
+  qcs_confidence: 0.30
+
+laformer_allow_ctra_fallback: true
+
+ctra:
+  lane_projection_weight: 0.2
+  lane_projection_radius: 2.5
+  conf_interpolated: 0.60
+  conf_extrapolated: 0.40
+
+paths:
+  qcs_ckpt: experts/qcs_style/outputs/checkpoints/qcs_multiclass_final/best.pt
+  laformer_ckpt: experts/laformer/outputs/best.pt
+  targets: outputs/work/completion_targets.json
+  targets_map: outputs/work/completion_targets_map.json
+  qcs_targets: outputs/work/qcs_targets.json
+  qcs_pred: outputs/work/qcs_targets_pred.json
+  completed_boxes: outputs/work/completed_boxes.json
+  annotation_dir: outputs/v1.0-trainval-permanence
+  sidecar_format: jsonl
